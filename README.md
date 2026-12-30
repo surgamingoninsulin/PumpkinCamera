@@ -46,7 +46,7 @@ The `[Keys]` values are Windows virtual-key codes. Set a key to `0` to disable i
 
 ## Build from source
 
-You need CMake 3.20+, Visual Studio 2022 (x64) and a copy of [PumpkinLoader](https://github.com/surgamingoninsulin/PumpkinLoader) for the headers.
+You need CMake 3.20+, Visual Studio (MSVC x64) and a copy of [PumpkinLoader](https://github.com/surgamingoninsulin/PumpkinLoader) for the headers.
 
 ```bat
 cmake -B build -A x64
