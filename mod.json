@@ -1,10 +1,11 @@
 {
   "Name": "PumpkinCamera",
-  "Version": "0.1.6",
+  "Version": "0.1.7",
   "LoaderVersion": "0.7.0",
   "GameVersion": "1.0.6",
   "Author": "SurGamingOnInsulin",
   "Description": "First-person camera (V): W/S walk; hold the right mouse button or walk to look around, otherwise the cursor shows (A/D off). Settings in camera.ini.",
   "Dll": "PumpkinCamera.dll",
+  "Dependencies": ["PumpkinDebug"],
   "Enabled": true
 }
